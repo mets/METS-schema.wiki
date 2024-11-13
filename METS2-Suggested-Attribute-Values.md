@@ -195,6 +195,18 @@ Additional values could include:
 
 Other values are possible; their interpretation is up to the specific METS profile.
 
+## `STATUS`: `<md>`, `<mdGrp>`
+
+Sample values from METS 1 are:
+
+* `superceded` - previous versions of metadata; no longer applicable to this object
+* `current` - current version of metadata for this object
+
+### Other values
+
+Other values are possible; their interpretation is up to the specific METS profile. METS 1 did not limit the possible values for this attribute.
+
+
 ## `USE`: `<md>`, `<mdGrp>`
 
 Recommended values for metadata `USE` attributes in METS 2 are:
