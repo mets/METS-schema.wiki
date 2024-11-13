@@ -90,6 +90,22 @@ Values allowed from METS 1 are any of the values for `BETYPE` except for `IDREF`
 
 Other values are possible; their interpretation is up to the specific METS profile.
 
+## `div@TYPE`
+
+Sample values from METS 1 are:
+
+* `chapter`
+* `article`
+* `page`
+* `track`
+* `segment`
+* `section`
+
+### Other values
+
+Other values are possible; their interpretation is up to the specific METS profile. METS 1 did not limit the possible values for this attribute.
+The METS 1 schema indicates that "suggestions for controlled vocabularies for TYPE may be found on the METS website," but there does not appear to have been work in this area since 2004, and it does not appear that any such suggestions ever appeared.
+
 ## `file@BETYPE`, `stream@BETYPE`
 
 Begin/End Type: An attribute that specifies the kind of `BEGIN` and/or `END` values that are being used.
@@ -201,26 +217,6 @@ Sample values from METS 1 are:
 
 * `superceded` - previous versions of metadata; no longer applicable to this object
 * `current` - current version of metadata for this object
-
-### Other values
-
-Other values are possible; their interpretation is up to the specific METS profile. METS 1 did not limit the possible values for this attribute.
-
-## `TYPE`: `<div>`
-
-Sample values from METS 1 are:
-
-* `chapter`
-* `article`
-* `page`
-* `track`
-* `segment`
-* `section`
-
-### Other values
-
-Other values are possible; their interpretation is up to the specific METS profile. METS 1 did not limit the possible values for this attribute.
-The METS 1 schema indicates that "suggestions for controlled vocabularies for TYPE may be found on the METS website," but there does not appear to have been work in this area since 2004, and it does not appear that any such suggestions ever appeared.
 
 ### Other values
 
