@@ -206,6 +206,25 @@ Sample values from METS 1 are:
 
 Other values are possible; their interpretation is up to the specific METS profile. METS 1 did not limit the possible values for this attribute.
 
+## `TYPE`: `<div>`
+
+Sample values from METS 1 are:
+
+* `chapter`
+* `article`
+* `page`
+* `track`
+* `segment`
+* `section`
+
+### Other values
+
+Other values are possible; their interpretation is up to the specific METS profile. METS 1 did not limit the possible values for this attribute.
+The METS 1 schema indicates that "suggestions for controlled vocabularies for TYPE may be found on the METS website," but there does not appear to have been work in this area since 2004, and it does not appear that any such suggestions ever appeared.
+
+### Other values
+
+Other values are possible; their interpretation is up to the specific METS profile. METS 1 did not limit the possible values for this attribute.
 
 ## `USE`: `<md>`, `<mdGrp>`
 
