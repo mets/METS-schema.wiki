@@ -227,7 +227,7 @@ Allowed values from METS 1 are:
 
 Possible values and their interpretation should be specified in the METS profile.
 
-## `CHECKSUMTYPE`: `<mdRef>`, `<mdWrap>`
+## `CHECKSUMTYPE`: `<file>`, `<mdRef>`, `<mdWrap>`
 
 Specifies the checksum algorithm used to produce the value
 contained in the `CHECKSUM` attribute. For a given implementation, the METS profile should specify the allowed values for `CHECKSUMTYPE` and the syntax of the `CHECKSUM` attribute.
