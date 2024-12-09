@@ -116,6 +116,29 @@ The only allowed value from METS 1 is `BYTE`; `BEGIN` and `END` point values rep
 
 Other values are possible; their interpretation is up to the specific METS profile.
 
+## `fileGrp@USE`, `file@USE`
+
+Sample values from METS 1 are:
+
+* `master`
+* `reference`
+* `thumbnails for image files`
+
+### Other values
+
+Other values are possible; their interpretation is up to the specific METS profile. METS 1 did not limit the possible values for this attribute.
+
+## `FLocat@USE`, `FContent@USE`
+
+Sample values from METS 1 are:
+
+* `service master`
+* `archive master`
+
+### Other values
+
+Other values are possible; their interpretation is up to the specific METS profile. METS 1 did not limit the possible values for this attribute.
+
 ## `md@USE`, `mdGrp@USE`
 
 Recommended values for metadata `USE` attributes in METS 2 are:
