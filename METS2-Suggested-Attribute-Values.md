@@ -33,6 +33,19 @@ Values allowed from METS 1 are:
 
 Other values are possible; their interpretation is up to the specific METS profile.
 
+## `altRecordID@TYPE`
+
+A description of the identifier type.
+
+Example values from METS 1:
+
+* `OCLC record number`
+* `LCCN`
+
+### Other values
+
+Other values are possible; their interpretation is up to the specific METS profile. METS 1 did not limit the possible values for this attribute.
+
 ## `area@SHAPE`
 
 An attribute that can be used [as in HTML](https://www.w3.org/TR/2011/WD-html5-20110405/author/the-map-element.html#attr-area-shape) to define the shape of the relevant area within the content file pointed to by the `<area>` element. Typically this would be used with image content (still image or video frame) when only a portion of the image pertains. If `SHAPE` is specified then `COORDS` must also be present. `SHAPE` should be used in conjunction with `COORDS` in the manner defined for the `shape` and `coords` attributes on an [HTML5 <area> element](https://www.w3.org/TR/2011/WD-html5-20110405/author/the-map-element.html#the-area-element). 
@@ -173,6 +186,16 @@ Sample values from METS 1 are:
 * stereograph
 * dataset
 * video
+
+### Other values
+
+Other values are possible; their interpretation is up to the specific METS profile. METS 1 did not limit the possible values for this attribute.
+
+## `metsDocumentID@TYPE`
+
+A description of the identifier type.
+
+METS 1 did not specify any sample values for this attribute. Suggested values may be listed here in the future.
 
 ### Other values
 
