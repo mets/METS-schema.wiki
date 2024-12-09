@@ -116,6 +116,20 @@ The only allowed value from METS 1 is `BYTE`; `BEGIN` and `END` point values rep
 
 Other values are possible; their interpretation is up to the specific METS profile.
 
+## `mets@TYPE`
+
+Sample values from METS 1 are:
+
+* book
+* journal
+* stereograph
+* dataset
+* video
+
+### Other values
+
+Other values are possible; their interpretation is up to the specific METS profile. METS 1 did not limit the possible values for this attribute.
+
 ## `transformfile@TRANSFORMTYPE`
 
 Used to indicate the type of transformation needed to render content of a file accessible. This may include unpacking a file into subsidiary files/streams.
