@@ -168,6 +168,19 @@ Sample values from METS 1 are:
 
 Other values are possible; their interpretation is up to the specific METS profile. METS 1 did not limit the possible values for this attribute.
 
+## `structMap@TYPE`
+
+Identifies the type of structure represented by the `<structMap>`.
+
+Sample values from METS 1:
+
+* `physical`: representing a purely physical structure
+* `logical`: representing a purely logical or intellectual structure
+
+### Other values
+
+Other values are possible; their interpretation is up to the specific METS profile. METS 1 did not limit the possible values for this attribute.
+
 ## `transformfile@TRANSFORMTYPE`
 
 Used to indicate the type of transformation needed to render content of a file accessible. This may include unpacking a file into subsidiary files/streams.
