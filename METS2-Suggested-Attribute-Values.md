@@ -92,6 +92,8 @@ Other values are possible; their interpretation is up to the specific METS profi
 
 ## `div@TYPE`
 
+Specifies the type of structural division that the `<div>` element represents.
+
 Sample values from METS 1 are:
 
 * `chapter`
@@ -118,6 +120,8 @@ Other values are possible; their interpretation is up to the specific METS profi
 
 ## `fileGrp@USE`, `file@USE`
 
+Indicates the intended use of all files or copies of the file aggregated under the parent element.
+
 Sample values from METS 1 are:
 
 * `master`
@@ -130,6 +134,8 @@ Other values are possible; their interpretation is up to the specific METS profi
 
 ## `FLocat@USE`, `FContent@USE`
 
+Indicates the intended use of the specific copy of the file referenced or included.
+
 Sample values from METS 1 are:
 
 * `service master`
@@ -140,6 +146,8 @@ Sample values from METS 1 are:
 Other values are possible; their interpretation is up to the specific METS profile. METS 1 did not limit the possible values for this attribute.
 
 ## `md@USE`, `mdGrp@USE`
+
+Specifies the purpose of the metadata included in this element.
 
 Recommended values for metadata `USE` attributes in METS 2 are:
 
@@ -155,6 +163,8 @@ Other values are possible; their interpretation is up to the specific METS profi
 
 
 ## `mets@TYPE`
+
+Specifies the class or type of the object.
 
 Sample values from METS 1 are:
 
