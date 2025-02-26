@@ -16,7 +16,7 @@ Values allowed from METS 1 are:
 * `CUSTODIAN`: The person(s) or institution(s) charged with the oversight of a document/collection.
 * `IPOWNER`: Intellectual Property Owner: The person(s) or institution holding copyright, trade or service marks or other intellectual property rights for the object.
 
-### Other values
+**Other values**
 
 Other values are possible; their interpretation is up to the specific METS profile.
 
@@ -29,7 +29,7 @@ Values allowed from METS 1 are:
 * `INDIVIDUAL`: Use if an individual has served as the agent.
 * `ORGANIZATION`: Use if an institution, corporate body, association, non-profit enterprise, government, religious body, etc. has served as the agent.
 
-### Other values
+**Other values**
 
 Other values are possible; their interpretation is up to the specific METS profile.
 
@@ -42,7 +42,7 @@ Example values from METS 1:
 * `OCLC record number`
 * `LCCN`
 
-### Other values
+**Other values**
 
 Other values are possible; their interpretation is up to the specific METS profile. METS 1 did not limit the possible values for this attribute.
 
@@ -58,7 +58,7 @@ Values allowed from METS 1 are:
 
 Implementations should interpret these values as in HTML 5. 
 
-### Other values
+**Other values**
 				
 Other values may be used for this attribute in METS 2, but their interpretation is implementation-specific.
 
@@ -89,7 +89,7 @@ The following time values are defined by reference to the [ST 12-1:2008](https:/
 
 Time codes should be formatted as in section 8 (Time code) of [ST 258:2004](https://ieeexplore.ieee.org/document/7291839), for example as HH:MM:SS:FF (hours, minutes, seconds, and frames) for a non-drop time code or as HH:MM:SS;FF for a drop frame time code.
 
-### Other values
+**Other values**
 
 Other values are possible; their interpretation is up to the specific METS profile.
 
@@ -99,7 +99,7 @@ Extent type: An attribute that specifies the kind of `EXTENT` values that are be
 
 Values allowed from METS 1 are any of the values for `BETYPE` except for `IDREF` and `XPTR`.
 
-### Other values
+**Other values**
 
 Other values are possible; their interpretation is up to the specific METS profile.
 
@@ -116,7 +116,7 @@ Sample values from METS 1 are:
 * `segment`
 * `section`
 
-### Other values
+**Other values**
 
 Other values are possible; their interpretation is up to the specific METS profile. METS 1 did not limit the possible values for this attribute.
 The METS 1 schema indicates that "suggestions for controlled vocabularies for TYPE may be found on the METS website," but there does not appear to have been work in this area since 2004, and it does not appear that any such suggestions ever appeared.
@@ -127,7 +127,7 @@ Begin/End Type: An attribute that specifies the kind of `BEGIN` and/or `END` val
 
 The only allowed value from METS 1 is `BYTE`; `BEGIN` and `END` point values represent the byte offsets into the parent file. 
 
-### Other values
+**Other values**
 
 Other values are possible; their interpretation is up to the specific METS profile.
 
@@ -141,7 +141,7 @@ Sample values from METS 1 are:
 * `reference`
 * `thumbnails for image files`
 
-### Other values
+**Other values**
 
 Other values are possible; their interpretation is up to the specific METS profile. METS 1 did not limit the possible values for this attribute.
 
@@ -154,7 +154,7 @@ Sample values from METS 1 are:
 * `service master`
 * `archive master`
 
-### Other values
+**Other values**
 
 Other values are possible; their interpretation is up to the specific METS profile. METS 1 did not limit the possible values for this attribute.
 
@@ -170,7 +170,7 @@ Recommended values for metadata `USE` attributes in METS 2 are:
 * `SOURCE` - Used to record descriptive and administrative metadata about the source format or media of a component of the METS object such as a digital content file. It is often used for discovery, data administration or preservation of the digital object. Corresponds to `<sourceMD>` in METS 1. 
 * `PROVENANCE` - Used to record any preservation-related actions taken on the various files which comprise a digital object (e.g., those subsequent to the initial digitization of the files such as transformation or migrations) or, in the case of born digital materials, the files’ creation. In short, digital provenance should be used to record information that allows both archival/library staff and scholars to understand what modifications have been made to a digital object and/or its constituent parts during its life cycle. This information can then be used to judge how those processes might have altered or corrupted the object’s ability to accurately represent the original item. One might, for example, record master derivative relationships and the process by which those derivations have been created. It may also be used for information regarding the migration/transformation of a file from its original digitization (e.g., OCR, TEI, etc.,) to its current incarnation as a digital object (e.g., JPEG2000). Can be expressed can be expressed using [PREMIS](https://www.loc.gov/standards/premis/) Events or other appropriate XML schemas. Corresponds to `<digiprovMD>` in METS 1. 
 
-### Other values
+**Other values**
 
 Other values are possible; their interpretation is up to the specific METS profile.
 
@@ -187,7 +187,7 @@ Sample values from METS 1 are:
 * dataset
 * video
 
-### Other values
+**Other values**
 
 Other values are possible; their interpretation is up to the specific METS profile. METS 1 did not limit the possible values for this attribute.
 
@@ -197,7 +197,7 @@ A description of the identifier type.
 
 METS 1 did not specify any sample values for this attribute. Suggested values may be listed here in the future.
 
-### Other values
+**Other values**
 
 Other values are possible; their interpretation is up to the specific METS profile. METS 1 did not limit the possible values for this attribute.
 
@@ -210,7 +210,7 @@ Sample values from METS 1:
 * `physical`: representing a purely physical structure
 * `logical`: representing a purely logical or intellectual structure
 
-### Other values
+**Other values**
 
 Other values are possible; their interpretation is up to the specific METS profile. METS 1 did not limit the possible values for this attribute.
 
@@ -223,7 +223,7 @@ Allowed values from METS 1 are:
 * `decompression`: The action of reversing data compression, i.e., the process of encoding information using fewer bits than an unencoded representation would use by means of specific encoding schemas.
 * `decryption`: The process of restoring data that has been obscured to make it unreadable without special knowledge (encrypted data) to its original form.
 
-### Other values
+**Other values**
 
 Possible values and their interpretation should be specified in the METS profile.
 
@@ -250,7 +250,7 @@ Generally, checksums should be encoded as hexadecimal digits (rather than as Bas
 
 Interoperable implementations of METS should be able to verify checksums using `CRC32`, `MD5`, `SHA-1`, `SHA-256`, `SHA-384`, and `SHA-512`, as these checksums are in wide use and tools to compute them are readily available.
 
-### Other values
+**Other values**
 
 Other values are possible; their interpretation is up to the specific METS profile.
 
@@ -267,7 +267,7 @@ Values allowed from METS 1 are:
 * `HANDLE`: A persistent URL resolvable via [handle.net](https://handle.net/). For interoperability, this should be a resolvable URL that includes the `https://handle.net/` prefix.
 * `DOI`: A Digital Object Identifier as described in ISO 26324. For interoperability, this should be a resolvable URL that includes the `https://doi.org/` prefix.
 
-### Other values
+**Other values**
 
 Other values are possible; their interpretation is up to the specific METS profile.
 
@@ -305,7 +305,7 @@ Additional values could include:
 * [`BIBFRAME`](https://www.loc.gov/bibframe/)
 * [`ALTO`](https://www.loc.gov/standards/alto/)
 
-### Other values
+**Other values**
 
 Other values are possible; their interpretation is up to the specific METS profile.
 
@@ -316,7 +316,7 @@ Sample values from METS 1 are:
 * `superceded` - previous versions of metadata; no longer applicable to this object
 * `current` - current version of metadata for this object
 
-### Other values
+**Other values**
 
 Other values are possible; their interpretation is up to the specific METS profile. METS 1 did not limit the possible values for this attribute.
 
